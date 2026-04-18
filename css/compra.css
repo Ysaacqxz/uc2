@@ -1,0 +1,13 @@
+.topo{
+    margin: 10px auto;
+    display: flex;
+}
+.topo h1{
+    margin-top: 135px ;
+}
+.topo img {
+    border-radius: 10px;
+}
+fieldset {
+    color:#242424;
+}

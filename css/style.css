@@ -1,0 +1,135 @@
+.header {
+    text-align: left;
+    background-color: #000;
+    padding: 20px;
+}
+.header figure img{
+    width: 300px;
+    height:160px;
+    margin: 0 auto;
+    padding: 0 ;
+}
+
+header figure{
+    margin: 0;
+
+}
+#destaque{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.jogodestaque{
+    display: inline-block;
+    max-width: 300px;
+    height: 540px;
+    margin: 10px;
+    border-radius: 30px;
+    padding: 10px;
+    vertical-align: top;
+    background-color: #242424;
+    align-items: center;
+    
+    
+    
+}
+.jogodestaque img {
+    width: 280px;
+    height: 360px;
+    border-radius: 30px;
+
+}
+body{
+    margin: 0;
+    padding: 10;
+    background: #000000;
+}
+body h1{
+    margin: 10px;
+    
+    font-weight:bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #fff;
+}
+footer{
+    background-color: #242424;
+    color: #fff;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.footer-container h3{
+    margin-bottom: 80px;
+
+}
+.footer-container {
+    flex-direction: row;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto ;
+    gap: 20px;
+    padding: 0 10px;
+}
+
+.footer-container div {
+    background-color: transparent;
+    padding: 20px;
+    align-items:center;
+    
+
+}
+#destaque h3{
+    color: rgb(80, 80, 80);
+    
+}
+#destaque h2{
+    color: #fff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#destaque p{
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    background-color: #f2c83f ;
+    margin-left: 85px;
+    margin-right: 85px;
+    border-radius: 5px;
+    
+}
+.footer-redes{
+    display: flex;
+    align-items: center;
+}
+.footer-collab{
+    display: flex;
+    align-items: center;
+
+}
+.footer-collab a{
+    color: #fff;
+}
+
+.footer-contato{
+    display: flex;
+    align-items: center;
+
+}
+#noticias {
+    border-radius: 50px;
+    width: 1000px;
+    height: 600px;
+    padding: 0;
+    margin: 0 auto;
+    display: block;
+    align-items: center;
+    justify-content: center;
+}
+#noticias p{
+    background-color: #fff;
+    color: #000;
+    border-radius: 5px;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
